@@ -1,5 +1,7 @@
 # GridPulse Energy Usage Dashboard
 
+![How much energy was used? Subtract the starting meter reading from the ending reading for each interval. meter: West   ·   interval kwh: 71](assets/project-illustration.jpg)
+
 **Portfolio project #43**  
 **Target roles:** Developer  
 **Suggested stack:** Python, SQL, Power BI
