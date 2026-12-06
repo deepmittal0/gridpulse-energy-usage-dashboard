@@ -1,13 +1,19 @@
-# GridPulse Energy Usage Dashboard
+# GridPulse — Energy Usage Analysis
 
-![How much energy was used? Subtract the starting meter reading from the ending reading for each interval. meter: West   ·   interval kwh: 71](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #43**  
-**Target roles:** Developer  
-**Suggested stack:** Python, SQL, Power BI
+## Problem and solution
+Derives energy consumption from cumulative meter readings and estimates interval cost.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python energy_usage.py 20 91 --rate 8
+python -m unittest discover -s tests
+```
+
+## Limitations
+Local calculation; dashboard, meter reset recovery and forecasting are not included.
+
+All examples are synthetic.
